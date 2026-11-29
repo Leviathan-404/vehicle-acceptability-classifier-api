@@ -1,0 +1,12 @@
+pytest==9.2.0
+pytest-cov==7.1.0
+pylint==4.1.3
+black==26.10.1
+#ipython==9.18.1 You can download separately if you want to use it for debugging or interactive exploration
+#ipykernel Same as above, you can download separately if you want to use it for debugging or interactive exploration
+#ipdb Ipython debugger, you can download separately if you want to use it for debugging or interactive exploration
+scikit-learn==1.9.1
+joblib==1.6.0
+pandas==3.1.1
+pathlib==1.0.1
+fastapi[standard]==0.165.0
