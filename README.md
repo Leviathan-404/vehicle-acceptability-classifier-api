@@ -13,13 +13,20 @@ Production-ready FastAPI inference service that predicts vehicle acceptability (
 vehicle-acceptability-classifier-api/
 ├── .github/
 │   └── workflows/
-│       └── ci.yml          # Automated pytest & coverage workflow
-├── app/                    # FastAPI application, schemas, and inference logic
-├── model/                  # Serialized scikit-learn pipeline (.joblib)
-├── tests/                  # Pytest unit & endpoint tests (TestClient + monkeypatch)
-├── Dockerfile              # Container build configuration
-├── requirements.txt        # Pinned Python dependencies
-└── README.md
+│       └── ci.yml
+├── assets/
+├── data/
+├── models/
+├── notebooks/
+├── src/
+├── tests/
+├── .gitignore
+├── Dockerfile
+├── LICENSE
+├── Makefile
+├── README.md
+├── main.py
+└── requirements.txt
 ```
 ## API Endpoints
 GET /health
