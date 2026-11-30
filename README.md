@@ -90,9 +90,10 @@ python -m pytest --cov=. --cov-report=term-missing -vv
 Build and run the containerized service locally:
 
 # Bash
-docker build -t vehicle-acceptability-api .
-docker run -p 8000:8000 vehicle-acceptability-api
-License
+### docker build -t vehicle-acceptability-api .
+### docker run -p 8000:8000 vehicle-acceptability-api
+
+# License
 This project is licensed under the MIT License.
 
 
